@@ -1,5 +1,7 @@
 # Organizador Automático de Arquivos por Pasta (Python CLI)
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Ferramenta de linha de comando (CLI) em **Python puro** (`pathlib`, `shutil` e `sys`) que organiza automaticamente os arquivos de uma pasta em subpastas por categoria e exibe um relatório detalhado no terminal ao final da execução.
 
 ## Funcionalidades
@@ -45,3 +47,7 @@ organizador-de-arquivos/
    ```bash
    python src/organizador.py
    ```
+
+## Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
