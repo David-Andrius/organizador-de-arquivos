@@ -1,0 +1,20 @@
+# Byte-compiled / cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Artefatos do PyInstaller (.exe, .zip e arquivos de build)
+build/
+dist/
+*.spec
+
+# Arquivos temporários do sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
