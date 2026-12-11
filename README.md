@@ -25,6 +25,7 @@ organizador-de-arquivos/
 ├── src/
 │   └── organizador.py
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
